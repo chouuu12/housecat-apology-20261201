@@ -1,0 +1,13 @@
+Build entry 1 for the make.fun bounty "Sincerely Not Sorry: A Housecat's One-Line Apology" (slug: u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a, $2 winner-take-all, FREE, can_submit true, day cap 5, GitHub-backed repo_url+commit_sha, blind rounds r1 cutoff 13:53 WIB today, r2 16:54 WIB, final 19:55 WIB). This is a fresh session started after the bounty opened.
+
+FIRST: download the kit (node ~/workspace/makefun-get-kit.mjs or GET https://make.fun/c/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/kit — if the /kit endpoint returns only manifest JSON, find the real tarball the way the script does) into ~/workspace/ (NOT /tmp — /tmp is a 512M tmpfs that fills up). Read the JUDGE BRIEF and kit RULES + competition.yaml FIRST: note the judge model, what is judged, weighting, what to avoid, the exact output gate (one line, char limit, file name) — then write the line through the judge's criteria.
+
+TASK: one-line apology in the voice of a housecat — funny, specific, surprising, in-character (cat logic, zero remorse, deadpan). Avoid generic "sorry not sorry" and knocked-vase clichés unless the twist is genuinely fresh. The program (main.ts or main.py per kit) must write the line to the output file exactly per the kit gate (1 line, within char limit, trailing newline ok, mode 0644, honor MAKEFUN_OUTPUT_DIR with /output fallback).
+
+WORKFLOW (mandatory): write → run → EDIT (a real revision) → run → commit. Simulate the grader locally first (empty output dir, run the entry, check file contents exactly). Run the kit check locally (node cli/makefun.mjs check) and report pass/fail/skip. STOP after commit + GitHub push — do NOT bundle, do NOT submit (parent bundles + submits).
+
+REPO: new LOCAL repo ~/workspace/housecat-20261201-entry1, then create a PUBLIC GitHub repo under the user's account (login chouuu12 — use the helper ~/workspace/custom-connectors/custom.github/bin/github_api.py; repo name housecat-apology-20261201), push, fill the repo About + add bounty badge + bounty link to README BEFORE first submit (submit without that is refused 422 — parent submits, but set it up now). Do NOT read any previous entry code. Do NOT use pkill. Do NOT background servers with setsid/nohup/&.
+
+prompt.txt: write a file prompt.txt in the repo containing EXACTLY this brief text verbatim (the full text of this message, from "Build entry 1" to the end).
+
+REPORT BACK: the chosen line (exact text + char count), commit SHA, GitHub repo URL, kit check result, local grader-sim result, and why this line should beat the judge brief's criteria.
